@@ -4,6 +4,8 @@
 #include "../MexTK/mex.h"
 #include "events.h"
 
+#define INTANG_COLANIM 10
+
 void Exit(GOBJ *menu);
 
 enum options_main
